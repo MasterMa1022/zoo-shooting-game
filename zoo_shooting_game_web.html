@@ -1,0 +1,70 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <meta name="format-detection" content="telephone=no">
+    <meta name="apple-mobile-web-app-capable" content="yes">
+    <meta name="apple-mobile-web-app-status-bar-style" content="black">
+    <meta name="description" content="动物园射击大赛 - 好玩的休闲小游戏">
+    <meta name="keywords" content="射击游戏,动物园,休闲游戏">
+    <title>动物园射击大赛</title>
+    <link rel="stylesheet" href="zoo_shooting_game_web.css">
+</head>
+<body>
+    <div class="game-container">
+        <!-- 标题 -->
+        <div class="title-frame">
+            <h1>🎯 动物园射击大赛 🎯</h1>
+        </div>
+        
+        <!-- 规则说明 -->
+        <div class="rules-frame">
+            <p>💰 10元玩一局，一局可以玩5次，余额耗尽为止！</p>
+        </div>
+        
+        <!-- 辅助提示 -->
+        <div class="hint-frame">
+            <p>🎯 点击'开始一局'按钮开始游戏，祝你好运！</p>
+        </div>
+        
+        <!-- 余额显示 -->
+        <div class="balance-frame">
+            <p id="balance-display">💵 当前余额：10.00元</p>
+        </div>
+        
+        <!-- 剩余次数显示 -->
+        <div class="attempts-frame">
+            <p id="attempts-display">🎯 剩余次数：0次</p>
+        </div>
+        
+        <!-- 动物显示区域 -->
+        <div class="animal-frame">
+            <div id="animal-display">🎯 准备就绪！</div>
+        </div>
+        
+        <!-- 奖励显示区域 -->
+        <div class="reward-frame">
+            <p id="reward-display">💰 等待抽奖...</p>
+        </div>
+        
+        <!-- 按钮区域 -->
+        <div class="button-frame">
+            <button id="start-game-btn" class="btn">开始一局</button>
+            <button id="shoot-btn" class="btn" disabled>继续射击</button>
+            <button id="restart-btn" class="btn">重新开始</button>
+            <button id="exit-btn" class="btn">退出游戏</button>
+        </div>
+        
+        <!-- 消息弹窗 -->
+        <div id="message-modal" class="modal">
+            <div class="modal-content">
+                <p id="modal-message"></p>
+                <button id="modal-close" class="btn">确定</button>
+            </div>
+        </div>
+    </div>
+    
+    <script src="zoo_shooting_game_web.js"></script>
+</body>
+</html>

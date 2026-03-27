@@ -1,0 +1,277 @@
+/* 全局样式 */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Microsoft YaHei", "微软雅黑", Arial, sans-serif;
+    background-color: #f0f8ff;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    padding: 20px;
+}
+
+/* 游戏容器 */
+.game-container {
+    background-color: #f0f8ff;
+    border-radius: 15px;
+    padding: 30px;
+    max-width: 600px;
+    width: 100%;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.1);
+}
+
+/* 标题样式 */
+.title-frame {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.title-frame h1 {
+    font-size: 2.5em;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+/* 规则说明样式 */
+.rules-frame {
+    text-align: center;
+    margin-bottom: 10px;
+}
+
+.rules-frame p {
+    font-size: 1.2em;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+/* 辅助提示样式 */
+.hint-frame {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.hint-frame p {
+    font-size: 1em;
+    color: #666666;
+}
+
+/* 余额显示样式 */
+.balance-frame {
+    text-align: center;
+    margin-bottom: 15px;
+}
+
+#balance-display {
+    font-size: 1.5em;
+    color: #2c3e50;
+    font-weight: bold;
+}
+
+/* 剩余次数显示样式 */
+.attempts-frame {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+#attempts-display {
+    font-size: 1.2em;
+    color: #666666;
+}
+
+/* 动物显示区域样式 */
+.animal-frame {
+    background-color: #ffffff;
+    border-radius: 15px;
+    padding: 60px;
+    text-align: center;
+    margin-bottom: 20px;
+    border: 2px solid #e0e0e0;
+}
+
+#animal-display {
+    font-size: 5em;
+    font-weight: bold;
+    min-height: 150px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* 奖励显示区域样式 */
+.reward-frame {
+    text-align: center;
+    margin-bottom: 30px;
+}
+
+#reward-display {
+    font-size: 1.4em;
+    color: #2c3e50;
+}
+
+/* 按钮区域样式 */
+.button-frame {
+    display: flex;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+/* 按钮样式 */
+.btn {
+    flex: 1;
+    min-width: 120px;
+    padding: 15px 20px;
+    font-size: 1.1em;
+    font-weight: bold;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    font-family: "Microsoft YaHei", "微软雅黑", Arial, sans-serif;
+}
+
+.btn:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.2);
+}
+
+.btn:active {
+    transform: translateY(0);
+}
+
+.btn:disabled {
+    background-color: #cccccc;
+    cursor: not-allowed;
+    transform: none;
+    box-shadow: none;
+}
+
+/* 开始一局按钮 */
+#start-game-btn {
+    background-color: #3498db;
+    color: white;
+}
+
+#start-game-btn:hover:not(:disabled) {
+    background-color: #2980b9;
+}
+
+/* 继续射击按钮 */
+#shoot-btn {
+    background-color: #2ecc71;
+    color: white;
+}
+
+#shoot-btn:hover:not(:disabled) {
+    background-color: #27ae60;
+}
+
+/* 重新开始按钮 */
+#restart-btn {
+    background-color: #f39c12;
+    color: white;
+}
+
+#restart-btn:hover:not(:disabled) {
+    background-color: #e67e22;
+}
+
+/* 退出按钮 */
+#exit-btn {
+    background-color: #e74c3c;
+    color: white;
+}
+
+#exit-btn:hover:not(:disabled) {
+    background-color: #c0392b;
+}
+
+/* 弹窗样式 */
+.modal {
+    display: none;
+    position: fixed;
+    z-index: 1000;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.5);
+    backdrop-filter: blur(5px);
+}
+
+.modal-content {
+    background-color: white;
+    margin: 15% auto;
+    padding: 30px;
+    border-radius: 15px;
+    width: 90%;
+    max-width: 400px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, 0.3);
+}
+
+.modal-content p {
+    font-size: 1.3em;
+    margin-bottom: 20px;
+    color: #2c3e50;
+}
+
+#modal-close {
+    background-color: #3498db;
+    color: white;
+    padding: 12px 30px;
+    font-size: 1.1em;
+}
+
+#modal-close:hover {
+    background-color: #2980b9;
+}
+
+/* 响应式设计 */
+@media (max-width: 768px) {
+    .game-container {
+        padding: 20px;
+    }
+    
+    .title-frame h1 {
+        font-size: 2em;
+    }
+    
+    #animal-display {
+        font-size: 4em;
+        min-height: 120px;
+    }
+    
+    .button-frame {
+        flex-direction: column;
+    }
+    
+    .btn {
+        width: 100%;
+        margin-bottom: 10px;
+    }
+}
+
+@media (max-width: 480px) {
+    .title-frame h1 {
+        font-size: 1.8em;
+    }
+    
+    .rules-frame p {
+        font-size: 1em;
+    }
+    
+    #animal-display {
+        font-size: 3em;
+        min-height: 100px;
+    }
+    
+    .animal-frame {
+        padding: 40px 20px;
+    }
+}
